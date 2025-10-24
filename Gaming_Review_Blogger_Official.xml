@@ -1,0 +1,84 @@
+
+<?xml version="1.0" encoding="UTF-8" ?>
+<b:blog xmlns:b="http://www.google.com/2005/gml/b">
+  <b:template-skin version="1">
+    <b:skin><![CDATA[
+      /* CSS القالب */
+      body {background-color: #0a0a0a; color: #fff; font-family: 'Cairo', sans-serif; margin:0; padding:0;}
+      header {background-color:#111; padding:20px; text-align:center; font-size:22px; font-weight:bold; border-bottom:2px solid #333;}
+      .container {display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:20px; padding:30px; max-width:900px; margin:auto;}
+      .card {background-color:#111; border-radius:15px; text-align:center; padding:20px; transition:0.3s; box-shadow:0 0 10px rgba(0,0,0,0.5);}
+      .card:hover {transform:scale(1.05); background-color:#222;}
+      .card img {width:80px; height:80px; border-radius:15px; margin-bottom:10px;}
+      .card h3 {color:#fff; font-size:18px; margin:5px 0;}
+      .card a {display:inline-block; margin-top:10px; background-color:#f39c12; color:#fff; text-decoration:none; padding:8px 15px; border-radius:10px; transition:0.3s;}
+      .card a:hover {background-color:#e67e22;}
+      .features {max-width:900px; margin:30px auto; background-color:#181818; padding:20px; border-radius:15px; box-shadow:0 0 8px rgba(0,0,0,0.4);}
+      .features h2 {text-align:center; color:#f39c12;}
+      .features ul {list-style:none; padding:0;}
+      .features li {margin:10px 0; font-size:15px; border-bottom:1px solid #333; padding-bottom:8px;}
+      footer {text-align:center; padding:15px; color:#aaa; background-color:#0f0f0f; margin-top:30px; font-size:14px;}
+    ]]></b:skin>
+  </b:template-skin>
+
+  <b:blog-settings>
+    <b:title>Gaming Review</b:title>
+    <b:description>مراجعات حقيقية لأشهر مواقع الألعاب والرهان في العالم العربي</b:description>
+  </b:blog-settings>
+
+  <b:sections>
+    <b:section id="main" class="main" maxwidgets="1" showaddelement="no">
+      <b:widget id="header-widget" type="HTML" locked="true" title="Header">
+        <b:widget-settings/>
+        <b:includable id="main">
+          <header>🎮 Gaming Review 🎯</header>
+          <div class="container">
+            <div class="card">
+              <img src="https://cdn-icons-png.flaticon.com/512/4313/4313725.png" alt="BC Game"/>
+              <h3>BC Game</h3>
+              <a href="#">سجل الآن</a>
+            </div>
+            <div class="card">
+              <img src="https://cdn-icons-png.flaticon.com/512/942/942748.png" alt="Betfyouri"/>
+              <h3>Betfyouri</h3>
+              <a href="#">سجل الآن</a>
+            </div>
+            <div class="card">
+              <img src="https://cdn-icons-png.flaticon.com/512/620/620851.png" alt="Stake"/>
+              <h3>Stake</h3>
+              <a href="#">سجل الآن</a>
+            </div>
+            <div class="card">
+              <img src="https://cdn-icons-png.flaticon.com/512/4712/4712108.png" alt="Melbet"/>
+              <h3>Melbet</h3>
+              <a href="#">سجل الآن</a>
+            </div>
+            <div class="card">
+              <img src="https://cdn-icons-png.flaticon.com/512/3081/3081559.png" alt="Betandyou"/>
+              <h3>Betandyou</h3>
+              <a href="#">سجل الآن</a>
+            </div>
+            <div class="card">
+              <img src="https://cdn-icons-png.flaticon.com/512/889/889440.png" alt="1xBet"/>
+              <h3>1xBet</h3>
+              <a href="#">سجل الآن</a>
+            </div>
+          </div>
+          <div class="features">
+            <h2>✨ مميزات المواقع</h2>
+            <ul>
+              <li><strong>BC Game:</strong> تصميم عصري ومكافآت ترحيبية مذهلة.</li>
+              <li><strong>Betfyouri:</strong> دعم عملاء ممتاز وسرعة في السحب.</li>
+              <li><strong>Stake:</strong> موثوق عالميًا ويقدم ألعابًا متنوعة.</li>
+              <li><strong>Melbet:</strong> خيارات مراهنة متعددة مع واجهة سهلة.</li>
+              <li><strong>Betandyou:</strong> يقدم عروضًا يومية وحوافز للاعبين.</li>
+              <li><strong>1xBet:</strong> أشهر منصة بواجهة احترافية وسرعة في الأداء.</li>
+            </ul>
+          </div>
+          <footer>© 2025 - Gaming Review | جميع الحقوق محفوظة</footer>
+        </b:includable>
+      </b:widget>
+    </b:section>
+  </b:sections>
+
+</b:blog>
